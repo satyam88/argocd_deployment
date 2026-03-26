@@ -59,4 +59,4 @@ spec:
         resources:
           requests:
             storage: 5Gi
-        storageClassName: ebs-sc
+        storageClassName: gp2
